@@ -1,0 +1,5 @@
+_check/
+__pycache__/
+assets/icons_raw/
+_build/
+*.pyc
